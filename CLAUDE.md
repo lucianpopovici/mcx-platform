@@ -189,7 +189,7 @@ read from the request that TS 24.379 does not define; `application` and
 `urgency` come from the call type's declaration.
 
 **Before you add or change a protocol constant**, read it from the documents in
-`docs/3GPP/` — the `.docx` originals, not the PDFs. Automated extraction of a
+`../docs/3gpp/` (outside this repository) — the `.docx` originals, not the PDFs. Automated extraction of a
 PDF table does not fail loudly; it returns a plausible invented table. That
 happened once already and is written up in PLT-CONF-AUDIT 2.
 
@@ -219,7 +219,8 @@ green does not mean every call type is reachable. Release numbers live in
 a release to a literal anywhere else.
 
 Its tables were extracted mechanically from all eight published versions of
-TS 24.380 in `docs/3GPP/`. If you add a protocol constant, add its release
+TS 24.380 then held in the repository (those exact files: git history at
+`a352b8a:docs/3GPP/`; `../docs/3gpp/` has later revisions of some). If you add a protocol constant, add its release
 alongside it, read from the documents.
 
 **Both layers are covered.** TS 24.380 floor control and TS 24.379 signalling
