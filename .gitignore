@@ -169,3 +169,12 @@ kb/
 # Claude Code local config
 .claude/
 .mcp.json
+
+# Official specifications live outside the repository, in ../docs/
+# (docs/3GPP/schemas/ stays tracked)
+/docs/3GPP/TS*/
+
+# Transfer files
+*.bundle
+/*.patch
+/tmp/
